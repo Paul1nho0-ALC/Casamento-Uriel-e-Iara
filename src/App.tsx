@@ -19,23 +19,22 @@ function App() {
           </div>
 
           <div className="relative -mt-16 px-4 pb-8 sm:px-6">
-            <div className="bg-white/95 backdrop-blur-xl rounded-4xl border-white/80 p-8 shadow-lg">
+            <div className="bg-white/95 backdrop-blur-xl rounded-4xl border-white/80 p-4 shadow-lg">
              <h1 className="font-dancing text-5xl sm:text-6xl text-[#808000] font-extrabold text-center mt-12 mb-12">
                   Uriel <span className="mx-2">&</span> Iara
                 </h1>
-              <div className="mx-auto mb-8 flex max-w-md flex-col items-start gap-3 rounded-[1.75rem] border border-[#808000]/20 bg-[#f6f8ed] px-6 py-4 text-center shadow-sm">
-                <p className="text-base uppercase tracking-[0.35em] text-[#6b6b00] self-center">Data</p>
-                <p className="text-sm font-semibold text-[#556b2f] flex items-center justify-center gap-3">
-                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#dbe4c5] text-[#6b8000]">
+              <div className="mx-auto mb-8 flex flex-col items-start gap-3 rounded-[1.75rem] border border-[#808000]/20 bg-[#f6f8ed] px-6 py-4 text-center shadow-sm">
+                <p className="text-sm font-semibold text-[#556b2f] flex flex-col items-center justify-start gap-3 w-full">
+                  <span className="inline-flex p-2 items-center justify-center rounded-full bg-[#dbe4c5] text-[#6b8000]">
                     <Calendar className="h-5 w-5" />
                   </span>
-                  26 DE SETEMBRO DE 2026
+                  26 DE SETEMBRO DE 2026 às 20:00H
                 </p>
-                <p className="text-md text-[#6b8000] flex items-center justify-center gap-3">
-                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#dbe4c5] text-[#6b8000]">
+                <p className="text-sm text-[#6b8000] flex flex-col items-center justify-start font-semibold gap-3 w-full uppercase">
+                  <span className="inline-flex p-2 items-center justify-center rounded-full bg-[#dbe4c5] text-[#6b8000]">
                     <MapPin className="h-5 w-5" />
                   </span>
-                  Local: Casa do Sousa
+                  Local: Casa do Sousa Produsom
                 </p>
               </div>
               <div className="text-center">
